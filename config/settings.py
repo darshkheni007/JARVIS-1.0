@@ -1,4 +1,9 @@
-GROQ_API_KEY = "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"
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 
 CHAT_MODELS = [
     "llama-3.1-8b-instant",
